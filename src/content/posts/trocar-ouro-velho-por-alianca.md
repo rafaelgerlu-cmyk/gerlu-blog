@@ -158,4 +158,4 @@ Na Gerlu, em Betim, a avaliação é feita **na hora**: você traz as joias de o
 
 **[Fale com a Gerlu pelo WhatsApp: (31) 99730-8292](https://wa.me/5531997308292)**
 
-Enquanto isso, veja os modelos de [alianças de casamento](https://www.gerlujoias.com.br/casamento?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=trocar-ouro-velho-por-alianca) e de [alianças de prata com ouro](https://www.gerlujoias.com.br/aliancas-ouro-e-prata?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=trocar-ouro-velho-por-alianca).
+Enquanto isso, veja os modelos de [alianças de casamento](https://www.gerlujoias.com.br/casamento?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=trocar-ouro-velho-por-alianca) e de [alianças de prata com ouro](https://www.gerlujoias.com.br/casamento/aliancas-ouro-e-prata?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=trocar-ouro-velho-por-alianca).

@@ -175,4 +175,4 @@ Ainda ficou em dúvida entre dois números? A equipe da Gerlu ajuda você a conf
 
 Ainda escolhendo o material? Veja as diferenças entre [ouro 18k ou 14k](/ouro-18k-ou-14k-diferenca/) antes de decidir.
 
-Já sabe o seu número? Veja os modelos de [alianças de casamento](https://www.gerlujoias.com.br/casamento?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=como-saber-tamanho-alianca) e de [alianças de prata com ouro](https://www.gerlujoias.com.br/aliancas-ouro-e-prata?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=como-saber-tamanho-alianca).
+Já sabe o seu número? Veja os modelos de [alianças de casamento](https://www.gerlujoias.com.br/casamento?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=como-saber-tamanho-alianca) e de [alianças de prata com ouro](https://www.gerlujoias.com.br/casamento/aliancas-ouro-e-prata?utm_source=blog&utm_medium=referral&utm_campaign=blog-post&utm_content=como-saber-tamanho-alianca).

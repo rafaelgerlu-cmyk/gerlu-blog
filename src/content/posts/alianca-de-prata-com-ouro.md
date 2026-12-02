@@ -149,4 +149,4 @@ Há 35 anos em Betim, a Gerlu trabalha com alianças de prata com ouro, prata e 
 
 **[Fale com a Gerlu pelo WhatsApp: (31) 99730-8292](https://wa.me/5531997308292)**
 
-Veja os modelos de [alianças de prata com ouro](https://www.gerlujoias.com.br/aliancas-ouro-e-prata) e de [alianças de casamento em ouro](https://www.gerlujoias.com.br/casamento).
+Veja os modelos de [alianças de prata com ouro](https://www.gerlujoias.com.br/casamento/aliancas-ouro-e-prata) e de [alianças de casamento em ouro](https://www.gerlujoias.com.br/casamento).
