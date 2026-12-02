@@ -25,3 +25,9 @@ export function storeLink(path = '', campaign = 'blog', content?: string) {
   if (content) u.searchParams.set('utm_content', content);
   return u.toString();
 }
+
+// Medição. Mesma propriedade GA4 do site principal (subdomínio entra junto).
+// Para desligar, deixe ga4Id como string vazia.
+export const ANALYTICS = {
+  ga4Id: 'G-RM8VZ8NX81',
+};

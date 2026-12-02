@@ -1,0 +1,39 @@
+---
+// GA4 do blog. Usa a MESMA propriedade do site principal (G-RM8VZ8NX81):
+// como blog.gerlujoias.com.br é subdomínio de gerlujoias.com.br, não precisa de
+// configuração de domínios cruzados — no GA4 separe os dois por "Nome do host".
+//
+// Além do pageview, manda dois eventos:
+//   clique_whatsapp — clique em qualquer link wa.me / api.whatsapp.com
+//   clique_loja     — clique em qualquer link para gerlujoias.com.br
+// Os dois carregam o post de origem, para dar pra ver qual artigo gera conversa.
+import { ANALYTICS } from '../consts';
+const id = ANALYTICS.ga4Id;
+---
+{id && (
+  <>
+    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${id}`}></script>
+    <script is:inline define:vars={{ id }}>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', id);
+
+      document.addEventListener('click', function (e) {
+        var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a) return;
+        var href = a.getAttribute('href') || '';
+        var evento = null;
+        if (/^https?:\/\/(wa\.me|api\.whatsapp\.com)/i.test(href)) evento = 'clique_whatsapp';
+        else if (/^https?:\/\/([a-z0-9-]+\.)*gerlujoias\.com\.br/i.test(href)) evento = 'clique_loja';
+        if (!evento) return;
+        gtag('event', evento, {
+          artigo: location.pathname,
+          destino: href,
+          texto_do_link: (a.textContent || '').trim().slice(0, 80),
+        });
+      }, true);
+    </script>
+  </>
+)}
